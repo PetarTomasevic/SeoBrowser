@@ -13,6 +13,6 @@
     <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3856.49" />
     <Resource Include="Assets\SeoBrowser.ico" />
     <Resource Include="Assets\SeoBrowser.png" />
-    <EmbeddedResource Include="..\..\Dokumentacija\LICENSE.md" LogicalName="SeoBrowser.LICENSE.md" />
+    <EmbeddedResource Include="..\..\LICENSE" LogicalName="SeoBrowser.LICENSE.md" />
   </ItemGroup>
 </Project>

@@ -2,7 +2,7 @@
 
 SeoBrowser is a focused Windows desktop browser for SEO work. It keeps webmaster consoles, diagnostic tools, and research sites in one place, with a grouped sidebar and browser tabs. The application was conceived and created by **Petar Tomašević**.
 
-![SeoBrowser main window](Dokumentacija/Images/main-window.png)
+![SeoBrowser main window](Code/GitHub/Images/main-window.png)
 
 ## Features
 
@@ -22,7 +22,7 @@ SeoBrowser displays third-party websites through Microsoft WebView2. Those servi
 
 The installer includes .NET 10 and Microsoft's offline WebView2 Evergreen Runtime installer. If WebView2 is already present, setup skips its installation. An internet connection is still needed to use online SEO services. The current SeoBrowser installer is unsigned, so Windows may display a publisher warning; verify that the file came from this project's release page before running it.
 
-The installer supports x64 Windows. A clean-machine installation has not yet been verified; see [installer details](Dokumentacija/Installer.md).
+The installer supports x64 Windows. A clean-machine installation has not yet been verified.
 
 ## Use SeoBrowser
 
@@ -30,21 +30,21 @@ The installer supports x64 Windows. A clean-machine installation has not yet bee
 
 Choose a tool in the left sidebar. **New tab** opens the selected tool in another tab; each tab has its own close button. The toolbar provides Back, Forward, Refresh, and **Open in browser**. You can also right-click a sidebar tool and choose **Open in new tab**.
 
-![Browser tabs and PageSpeed Insights](Dokumentacija/Images/tabs.png)
+![Browser tabs and PageSpeed Insights](Code/GitHub/Images/tabs.png)
 
-The initial catalog has five tools in each group. It includes Google Search Console, Bing Webmaster Tools, Yandex Webmaster, Baidu Search Resource Platform, Naver Search Advisor, PageSpeed Insights, Rich Results Test, GTmetrix, Ahrefs Site Audit, W3C Markup Validator, Google Trends, Google Keyword Planner, Ahrefs Keywords Explorer, Semrush Keyword Magic Tool, and AnswerThePublic. See the [catalog and official links](Dokumentacija/Default-Tool-Catalog.md).
+The initial catalog has five tools in each group. It includes Google Search Console, Bing Webmaster Tools, Yandex Webmaster, Baidu Search Resource Platform, Naver Search Advisor, PageSpeed Insights, Rich Results Test, GTmetrix, Ahrefs Site Audit, W3C Markup Validator, Google Trends, Google Keyword Planner, Ahrefs Keywords Explorer, Semrush Keyword Magic Tool, and AnswerThePublic.
 
 ### Add or edit a tool
 
 Select **Add tool**, enter a name and an HTTPS URL, and choose an existing category or type a new one. The new link appears in the sidebar. To change or remove a saved tool, right-click it in the sidebar and choose **Edit tool** or **Remove tool**.
 
-![Add a tool dialog](Dokumentacija/Images/add-tool.png)
+![Add a tool dialog](Code/GitHub/Images/add-tool.png)
 
 ### Manage categories
 
 Select **Categories** to add a category or delete an empty one. Drag a tool onto another category heading or tool list to move it. Categories containing tools cannot be deleted until their tools are moved or removed.
 
-![Manage categories dialog](Dokumentacija/Images/categories.png)
+![Manage categories dialog](Code/GitHub/Images/categories.png)
 
 ### Accounts and sign-in
 
@@ -54,7 +54,7 @@ Service sign-in pages may open a new tab. If a provider blocks embedded sign-in,
 
 Choose **About** to see the creator information, links, and scrollable MIT license text.
 
-![About SeoBrowser dialog](Dokumentacija/Images/about.png)
+![About SeoBrowser dialog](Code/GitHub/Images/about.png)
 
 ## Uninstall and local data
 
@@ -76,7 +76,7 @@ To create the installer, install [Inno Setup 7](https://jrsoftware.org/inno-setu
 powershell -NoProfile -ExecutionPolicy Bypass -File Code\Installer\Build-Installer.ps1
 ```
 
-The script downloads Microsoft's WebView2 offline installer when absent, checks its digital signature, publishes a self-contained win-x64 app, and writes the setup executable under `Code\Installer\Output`. Build artifacts, the downloaded runtime, and browser profiles are excluded from Git. See [installer documentation](Dokumentacija/Installer.md) for details.
+The script downloads Microsoft's WebView2 offline installer when absent, checks its digital signature, publishes a self-contained win-x64 app, and writes the setup executable under `Code\Installer\Output`. Build artifacts, the downloaded runtime, and browser profiles are excluded from Git.
 
 ## Project layout
 
@@ -84,7 +84,7 @@ The script downloads Microsoft's WebView2 offline installer when absent, checks 
 | --- | --- |
 | `Code/SeoBrowser.App` | WPF application and assets |
 | `Code/Installer` | Installer source and build script |
-| `Dokumentacija` | Plans, technical notes, change log, screenshots, and canonical MIT license |
+| `Code/GitHub/Images` | Screenshots used by this README |
 
 ## Creator and license
 
