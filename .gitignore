@@ -1,0 +1,14 @@
+.vs/
+**/.vs/
+**/bin/
+**/obj/
+**/Data/
+**/.dotnet/
+**/.edge-mockup/
+Code/Builds/
+Code/Installer/Payload/
+Code/Installer/Output/
+Code/Installer/Prerequisites/*.exe
+*.user
+*.suo
+*.tmp
