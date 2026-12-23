@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+**/Data/
+.dotnet/
+.edge-mockup/
+Builds/
+Installer/Payload/
+Installer/Output/
+Installer/Prerequisites/*.exe
