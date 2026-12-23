@@ -2,7 +2,20 @@
 
 SeoBrowser is a focused Windows desktop browser for SEO work. It keeps webmaster consoles, diagnostic tools, and research sites in one place, with a grouped sidebar and browser tabs. The application was conceived and created by **Petar Tomašević**.
 
+[**⬇ Download SeoBrowser for Windows**](https://github.com/PetarTomasevic/SeoBrowser/releases)
+
+**You do not need Visual Studio, .NET, or programming knowledge to install SeoBrowser.** Download the installer from the Releases page. Do not use GitHub's **Code → Download ZIP** button; that ZIP contains source files, not the installer.
+
 ![SeoBrowser main window](Code/GitHub/Images/main-window.png)
+
+## Download and install — simple steps
+
+1. Click **Download SeoBrowser for Windows** above.
+2. On the Releases page, open the newest release and find its **Assets** section. Click the file named `SeoBrowser-Setup-0.1.0-win-x64.exe` (or a newer `SeoBrowser-Setup-...-win-x64.exe`).
+3. Open the downloaded `.exe` file. Approve the Windows administrator prompt and follow the setup wizard. The default installation folder is **Program Files\SeoBrowser**.
+4. Open the Windows **Start** menu, search for **SeoBrowser**, and launch it. You can also choose a desktop shortcut during setup.
+
+The installer includes the .NET and WebView2 components needed by the app. You only need an internet connection when opening the online SEO tools. If the Releases page has no installer file yet, the maintainer has not uploaded a downloadable release.
 
 ## Features
 
@@ -14,15 +27,7 @@ SeoBrowser is a focused Windows desktop browser for SEO work. It keeps webmaster
 
 SeoBrowser displays third-party websites through Microsoft WebView2. Those services are independent of this project and may require accounts, paid plans, or an external browser for sign-in.
 
-## Install on Windows
-
-1. Open this repository's **Releases** page and download the latest `SeoBrowser-Setup-...-win-x64.exe` file. The installer is a release asset, not a file in the source tree.
-2. Run the installer and approve the Windows administrator prompt. The default destination is **Program Files\SeoBrowser**.
-3. Optionally select a desktop shortcut, then launch **SeoBrowser** from the Start menu.
-
-The installer includes .NET 10 and Microsoft's offline WebView2 Evergreen Runtime installer. If WebView2 is already present, setup skips its installation. An internet connection is still needed to use online SEO services. The current SeoBrowser installer is unsigned, so Windows may display a publisher warning; verify that the file came from this project's release page before running it.
-
-The installer supports x64 Windows. A clean-machine installation has not yet been verified.
+The installer is for x64 Windows. It is currently unsigned, so Windows may show a publisher warning. Only run a copy obtained from this project's release page. Installation on a clean Windows computer has not yet been verified.
 
 ## Use SeoBrowser
 
