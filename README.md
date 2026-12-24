@@ -11,7 +11,7 @@ SeoBrowser is a focused Windows desktop browser for SEO work. It keeps webmaster
 ## Download and install — simple steps
 
 1. Click **Download SeoBrowser for Windows** above.
-2. On the Releases page, open the newest release and find its **Assets** section. Click the file named `SeoBrowser-Setup-0.1.0-win-x64.exe` (or a newer `SeoBrowser-Setup-...-win-x64.exe`).
+2. On the Releases page, open the newest release and find its **Assets** section. Click the file named `SeoBrowser-Setup-0.1.1-win-x64.exe` (or a newer `SeoBrowser-Setup-...-win-x64.exe`).
 3. Open the downloaded `.exe` file. Approve the Windows administrator prompt and follow the setup wizard. The default installation folder is **Program Files\SeoBrowser**.
 4. Open the Windows **Start** menu, search for **SeoBrowser**, and launch it. You can also choose a desktop shortcut during setup.
 
